@@ -39,6 +39,10 @@ d.showAsDialog(Scale.DIALOG_W);
 ANDROID_JAR=/path/to/platforms/android-35/android.jar ./build.sh
 ```
 
+## 參與
+
+參與方式見 [CONTRIBUTING](CONTRIBUTING.md)，安全問題見 [SECURITY](SECURITY.md)。所有公開專案的入口為 [myluxcar-community](https://github.com/haomaitw/myluxcar-community)。
+
 ## 授權
 
 [Apache License 2.0](LICENSE)，圖示來源見 [NOTICE](NOTICE)。本專案為獨立開發，與車廠無關。

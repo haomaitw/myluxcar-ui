@@ -1,0 +1,4 @@
+blank_issues_enabled: false
+contact_links:
+  - {name: 安全問題, url: "https://github.com/haomaitw/myluxcar-ui/security/advisories/new", about: 請私下回報}
+  - {name: 提問與討論, url: "https://github.com/haomaitw/myluxcar-community/discussions", about: 使用問題與想法}

@@ -1,0 +1,17 @@
+name: 問題回報
+description: 元件或文件有錯誤
+body:
+  - type: textarea
+    id: what
+    attributes: {label: 發生什麼事, description: 請附上最小範例與實際結果}
+    validations: {required: true}
+  - type: input
+    id: env
+    attributes: {label: 環境, placeholder: "例如 Android 12、JDK 17"}
+    validations: {required: true}
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 個人資料
+      options:
+        - {label: "內容與截圖沒有車牌、車身號碼、位置、帳號或電話", required: true}
