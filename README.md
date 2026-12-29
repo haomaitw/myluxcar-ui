@@ -1,3 +1,14 @@
+<p align="center"><img src="images/banner.png" alt="MyLuxCar UI 介面元件" width="100%"></p>
+
+<p align="center">
+<a href="#使用"><b>使用</b></a>　・　
+<a href="#檢查"><b>檢查</b></a>　・　
+<a href="#參與"><b>參與</b></a>　・　
+<a href="https://github.com/haomaitw/myluxcar-community"><b>社群</b></a>
+</p>
+
+[![自動檢查](https://github.com/haomaitw/myluxcar-ui/actions/workflows/build.yml/badge.svg)](https://github.com/haomaitw/myluxcar-ui/actions/workflows/build.yml)
+
 # MyLuxCar UI
 
 適合車內大螢幕的 Android 介面元件，以純 Java 撰寫，沒有其他相依。支援 Android 12（API 31）以上。
